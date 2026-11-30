@@ -133,3 +133,4 @@
 - [2026-11-25] (Wednesday) Cross-referenced suspicious port list against SANS top attacked ports
 - [2026-11-27] (Friday) Tested high-volume traffic alert against iperf3 generated traffic
 - [2026-11-27] (Friday) Tested high-volume traffic alert against iperf3 generated traffic
+- [2026-11-30] (Monday) Reviewed Scapy sniff() store=False flag for memory efficiency on long captures
