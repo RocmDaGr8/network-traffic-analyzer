@@ -134,3 +134,4 @@
 - [2026-11-27] (Friday) Tested high-volume traffic alert against iperf3 generated traffic
 - [2026-11-27] (Friday) Tested high-volume traffic alert against iperf3 generated traffic
 - [2026-11-30] (Monday) Reviewed Scapy sniff() store=False flag for memory efficiency on long captures
+- [2026-12-02] (Wednesday) Reviewed protocol distribution logic in print_report()
