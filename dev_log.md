@@ -141,3 +141,4 @@
 - [2026-12-07] (Monday) Tested high-volume traffic alert against iperf3 generated traffic
 - [2026-12-09] (Wednesday) Ran analyzer on sample pcap from Wireshark sample captures page
 - [2026-12-10] (Thursday) Reviewed Scapy sniff() store=False flag for memory efficiency on long captures
+- [2026-12-11] (Friday) Tested live capture mode on loopback interface with nmap scan
