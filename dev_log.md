@@ -143,3 +143,4 @@
 - [2026-12-10] (Thursday) Reviewed Scapy sniff() store=False flag for memory efficiency on long captures
 - [2026-12-11] (Friday) Tested live capture mode on loopback interface with nmap scan
 - [2026-12-12] (Saturday) Reviewed protocol distribution logic in print_report()
+- [2026-12-15] (Tuesday) Cross-referenced suspicious port list against SANS top attacked ports
