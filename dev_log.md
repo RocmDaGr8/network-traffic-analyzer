@@ -145,3 +145,4 @@
 - [2026-12-12] (Saturday) Reviewed protocol distribution logic in print_report()
 - [2026-12-15] (Tuesday) Cross-referenced suspicious port list against SANS top attacked ports
 - [2026-12-16] (Wednesday) Reviewed port scan detection threshold — 15 unique ports in 1s holding up well
+- [2026-12-16] (Wednesday) Reviewed port scan detection threshold — 15 unique ports in 1s holding up well
