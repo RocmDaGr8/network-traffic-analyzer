@@ -147,3 +147,4 @@
 - [2026-12-16] (Wednesday) Reviewed port scan detection threshold — 15 unique ports in 1s holding up well
 - [2026-12-16] (Wednesday) Reviewed port scan detection threshold — 15 unique ports in 1s holding up well
 - [2026-12-17] (Thursday) Tested high-volume traffic alert against iperf3 generated traffic
+- [2026-12-18] (Friday) Verified suspicious port list covers common C2 and RAT ports
