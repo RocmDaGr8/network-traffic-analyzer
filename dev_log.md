@@ -150,3 +150,4 @@
 - [2026-12-18] (Friday) Verified suspicious port list covers common C2 and RAT ports
 - [2026-12-21] (Monday) Tested live capture mode on loopback interface with nmap scan
 - [2026-12-22] (Tuesday) Reviewed protocol distribution logic in print_report()
+- [2026-12-23] (Wednesday) Checked edge case: packets with no IP layer handled gracefully
