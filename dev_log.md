@@ -151,3 +151,4 @@
 - [2026-12-21] (Monday) Tested live capture mode on loopback interface with nmap scan
 - [2026-12-22] (Tuesday) Reviewed protocol distribution logic in print_report()
 - [2026-12-23] (Wednesday) Checked edge case: packets with no IP layer handled gracefully
+- [2026-12-24] (Thursday) Profiled analyzer against 10k packet pcap — no performance issues
