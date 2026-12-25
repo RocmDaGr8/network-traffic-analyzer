@@ -152,3 +152,4 @@
 - [2026-12-22] (Tuesday) Reviewed protocol distribution logic in print_report()
 - [2026-12-23] (Wednesday) Checked edge case: packets with no IP layer handled gracefully
 - [2026-12-24] (Thursday) Profiled analyzer against 10k packet pcap — no performance issues
+- [2026-12-25] (Friday) Cross-referenced suspicious port list against SANS top attacked ports
