@@ -153,3 +153,4 @@
 - [2026-12-23] (Wednesday) Checked edge case: packets with no IP layer handled gracefully
 - [2026-12-24] (Thursday) Profiled analyzer against 10k packet pcap — no performance issues
 - [2026-12-25] (Friday) Cross-referenced suspicious port list against SANS top attacked ports
+- [2026-12-28] (Monday) Verified suspicious port list covers common C2 and RAT ports
