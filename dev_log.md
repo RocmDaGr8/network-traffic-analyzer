@@ -156,3 +156,4 @@
 - [2026-12-28] (Monday) Verified suspicious port list covers common C2 and RAT ports
 - [2026-12-29] (Tuesday) Ran analyzer on sample pcap from Wireshark sample captures page
 - [2026-12-30] (Wednesday) Reviewed Scapy sniff() store=False flag for memory efficiency on long captures
+- [2026-12-31] (Thursday) Tested live capture mode on loopback interface with nmap scan
